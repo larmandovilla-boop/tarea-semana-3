@@ -1,0 +1,10 @@
+Es importante que los proyectos de software mantengan un registro de cambios porque permite 
+conocer qué modificaciones se han realizado a lo largo del tiempo.
+ Herramientas como Git ayudan a guardar cada cambio de forma organizada y segura. 
+ Esto facilita identificar errores y corregirlos cuando sea necesario.
+  También permite recuperar versiones anteriores del proyecto si ocurre algún problema.
+   Además, varios desarrolladores pueden trabajar al mismo tiempo sin perder información. 
+   El registro de cambios mejora la comunicación entre los miembros del equipo.
+    Gracias a esto, todos pueden entender mejor la evolución del proyecto.
+     Mantener un historial organizado aumenta la calidad del software y hace más eficiente
+      el trabajo colaborativo.

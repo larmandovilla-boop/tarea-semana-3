@@ -1,0 +1,6 @@
+Repositorio: Un repositorio es un sistema de almacenamiento digital centralizado donde se organizan,
+ resguardan y comparten archivos, datos o códigos. 
+ Commit: Un commit es un punto de control, algo así como una fotografía o copia de seguridad del 
+ estado de tu código en un momento específico. 
+Push: Un push en GitHub es el proceso de subir los cambios de tu código desde 
+tu computadora (repositorio local) hacia la nube (repositorio remoto).
